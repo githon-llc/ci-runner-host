@@ -1,0 +1,49 @@
+name: collector
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  collector:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: collector
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: collector/go.mod
+          cache: false
+      - name: go vet
+        run: go vet ./...
+      - name: go test
+        run: go test ./...
+      - name: build linux/amd64
+        run: CGO_ENABLED=0 GOOS=linux GOARCH=amd64 go build -o dist/ghr-collect .
+
+  report:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: syntax
+        run: |
+          bash -n report/pull.sh
+          python3 -B -m py_compile report/join.py
+      - name: unittest
+        run: python3 -B -m unittest discover -s report -p 'test_*.py'
+
+  scripts:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: setup scripts are ASCII-only
+        run: |
+          rc=0
+          LC_ALL=C grep -n '[^[:print:][:space:]]' runner-host-setup.sh Install-RunnerHost.ps1 || rc=$?
+          [ "$rc" -eq 1 ]

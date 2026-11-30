@@ -1,0 +1,2913 @@
+[2026-11-30 10:46:23Z INFO HostContext] No proxy settings were found based on environmental variables (http_proxy/https_proxy/HTTP_PROXY/HTTPS_PROXY)
+[2026-11-30 10:46:23Z INFO HostContext] Well known directory 'Bin': '/home/git/runners/org-1/bin'
+[2026-11-30 10:46:23Z INFO HostContext] Well known directory 'Root': '/home/git/runners/org-1'
+[2026-11-30 10:46:23Z INFO HostContext] Well known config file 'Credentials': '/home/git/runners/org-1/.credentials'
+[2026-11-30 10:46:23Z INFO HostContext] Well known directory 'Bin': '/home/git/runners/org-1/bin'
+[2026-11-30 10:46:23Z INFO HostContext] Well known directory 'Root': '/home/git/runners/org-1'
+[2026-11-30 10:46:23Z INFO HostContext] Well known config file 'Runner': '/home/git/runners/org-1/.runner'
+[2026-11-30 10:46:23Z INFO Worker] Version: 2.338.2
+[2026-11-30 10:46:23Z INFO Worker] Commit: d1eb12d4b115c301201de27d667284e1a80f2ab5
+[2026-11-30 10:46:23Z INFO Worker] Culture: en-US
+[2026-11-30 10:46:23Z INFO Worker] UI Culture: en-US
+[2026-11-30 10:46:23Z INFO Worker] Waiting to receive the job message from the channel.
+[2026-11-30 10:46:23Z INFO ProcessChannel] Receiving message of length 48192, with hash 'e9186d2b183a55f66626806cad39cd180ef63b5e37972e610d2ce5a6127d5d83'
+[2026-11-30 10:46:23Z INFO Worker] Message received.
+[2026-11-30 10:46:23Z INFO Worker] Job message:
+ {
+  "fileTable": [
+    ".github/workflows/example.yml"
+  ],
+  "mask": [
+    {
+      "type": "regex",
+      "value": "***"
+    },
+    {
+      "type": "regex",
+      "value": "***"
+    },
+    {
+      "type": "regex",
+      "value": "***"
+    },
+    {
+      "type": "regex",
+      "value": "***"
+    },
+    {
+      "type": "regex",
+      "value": "***"
+    },
+    {
+      "type": "regex",
+      "value": "***"
+    },
+    {
+      "type": "regex",
+      "value": "***"
+    },
+    {
+      "type": "regex",
+      "value": "***"
+    },
+    {
+      "type": "regex",
+      "value": "***"
+    },
+    {
+      "type": "regex",
+      "value": "***"
+    },
+    {
+      "type": "regex",
+      "value": "***"
+    },
+    {
+      "type": "regex",
+      "value": "***"
+    },
+    {
+      "type": "regex",
+      "value": "***"
+    },
+    {
+      "type": "regex",
+      "value": "***"
+    },
+    {
+      "type": "regex",
+      "value": "***"
+    },
+    {
+      "type": "regex",
+      "value": "***"
+    },
+    {
+      "type": "regex",
+      "value": "***"
+    },
+    {
+      "type": "regex",
+      "value": "***"
+    },
+    {
+      "type": "regex",
+      "value": "***"
+    },
+    {
+      "type": "regex",
+      "value": "***"
+    },
+    {
+      "type": "regex",
+      "value": "***"
+    },
+    {
+      "type": "regex",
+      "value": "***"
+    },
+    {
+      "type": "regex",
+      "value": "***"
+    },
+    {
+      "type": "regex",
+      "value": "***"
+    }
+  ],
+  "steps": [
+    {
+      "type": "action",
+      "reference": {
+        "type": "repository",
+        "name": "actions/checkout",
+        "ref": "v5",
+        "repositoryType": "GitHub"
+      },
+      "contextName": "__actions_checkout",
+      "inputs": {
+        "type": 2,
+        "file": 1,
+        "line": 53,
+        "col": 11,
+        "map": [
+          {
+            "key": {
+              "type": 0,
+              "file": 1,
+              "line": 53,
+              "col": 11,
+              "lit": "fetch-depth"
+            },
+            "value": {
+              "type": 0,
+              "file": 1,
+              "line": 53,
+              "col": 24,
+              "lit": "0"
+            }
+          }
+        ]
+      },
+      "condition": "success()",
+      "id": "e4b9226a-9662-4b3f-85a7-80446f58d929",
+      "name": "__actions_checkout"
+    },
+    {
+      "type": "action",
+      "reference": {
+        "type": "script"
+      },
+      "displayNameToken": {
+        "type": 0,
+        "file": 1,
+        "line": 55,
+        "col": 15,
+        "lit": "Decide whether the job runs"
+      },
+      "contextName": "gate",
+      "environment": {
+        "type": 2,
+        "file": 1,
+        "line": 58,
+        "col": 11,
+        "map": [
+          {
+            "key": {
+              "type": 0,
+              "file": 1,
+              "line": 58,
+              "col": 11,
+              "lit": "EVENT_NAME"
+            },
+            "value": {
+              "type": 3,
+              "file": 1,
+              "line": 58,
+              "col": 23,
+              "expr": "github.event_name"
+            }
+          },
+          {
+            "key": {
+              "type": 0,
+              "file": 1,
+              "line": 59,
+              "col": 11,
+              "lit": "BASE_SHA"
+            },
+            "value": {
+              "type": 3,
+              "file": 1,
+              "line": 59,
+              "col": 21,
+              "expr": "github.event.pull_request.base.sha || ''"
+            }
+          }
+        ]
+      },
+      "inputs": {
+        "type": 2,
+        "map": [
+          {
+            "key": "***",
+            "value": {
+              "type": 0,
+              "file": 1,
+              "line": 60,
+              "col": 14,
+              "lit": "if [ \"$EVENT_NAME\" != \"pull_request\" ]; then\n  echo \"run=true\" >> \"$GITHUB_OUTPUT\"\n  exit 0\nfi\nchanged=$(git diff --name-only \"$BASE_SHA\"...HEAD)\nprintf 'changed files:\\n%s\\n' \"$changed\"\necho \"run=true\" >> \"$GITHUB_OUTPUT\"\n"
+            }
+          }
+        ]
+      },
+      "condition": "success()",
+      "id": "b1746daf-9da7-419e-b0b7-5d27842d082a",
+      "name": "gate"
+    },
+    {
+      "type": "action",
+      "reference": {
+        "type": "repository",
+        "name": "actions/setup-node",
+        "ref": "v6",
+        "repositoryType": "GitHub"
+      },
+      "contextName": "__actions_setup-node",
+      "inputs": {
+        "type": 2,
+        "file": 1,
+        "line": 89,
+        "col": 11,
+        "map": [
+          {
+            "key": {
+              "type": 0,
+              "file": 1,
+              "line": 89,
+              "col": 11,
+              "lit": "node-version"
+            },
+            "value": {
+              "type": 0,
+              "file": 1,
+              "line": 89,
+              "col": 25,
+              "lit": "24"
+            }
+          },
+          {
+            "key": {
+              "type": 0,
+              "file": 1,
+              "line": 90,
+              "col": 11,
+              "lit": "cache"
+            },
+            "value": {
+              "type": 3,
+              "file": 1,
+              "line": 90,
+              "col": 18,
+              "expr": "vars.EXAMPLE_FLAG != 'true' && 'npm' || ''"
+            }
+          },
+          {
+            "key": {
+              "type": 0,
+              "file": 1,
+              "line": 91,
+              "col": 11,
+              "lit": "cache-dependency-path"
+            },
+            "value": {
+              "type": 0,
+              "file": 1,
+              "line": 91,
+              "col": 34,
+              "lit": "package-lock.json"
+            }
+          }
+        ]
+      },
+      "condition": "success() && (steps.gate.outputs.run == 'true')",
+      "id": "dab9a12e-1736-40bb-92c3-d9b9d3df3794",
+      "name": "__actions_setup-node"
+    },
+    {
+      "type": "action",
+      "reference": {
+        "type": "script"
+      },
+      "displayNameToken": {
+        "type": 0,
+        "file": 1,
+        "line": 93,
+        "col": 15,
+        "lit": "Install dependencies"
+      },
+      "contextName": "__run",
+      "inputs": {
+        "type": 2,
+        "map": [
+          {
+            "key": "***",
+            "value": {
+              "type": 0,
+              "file": 1,
+              "line": 96,
+              "col": 14,
+              "lit": "npm ci"
+            }
+          },
+          {
+            "key": "***",
+            "value": {
+              "type": 0,
+              "file": 1,
+              "line": 95,
+              "col": 28,
+              "lit": "./app"
+            }
+          }
+        ]
+      },
+      "condition": "success() && (steps.gate.outputs.run == 'true')",
+      "id": "f6b3ad76-33db-4cf2-b05a-649d1bf552b4",
+      "name": "__run"
+    },
+    {
+      "type": "action",
+      "reference": {
+        "type": "script"
+      },
+      "displayNameToken": {
+        "type": 0,
+        "file": 1,
+        "line": 98,
+        "col": 15,
+        "lit": "Run example task"
+      },
+      "contextName": "__run_2",
+      "inputs": {
+        "type": 2,
+        "map": [
+          {
+            "key": "***",
+            "value": {
+              "type": 0,
+              "file": 1,
+              "line": 101,
+              "col": 14,
+              "lit": "npm run example"
+            }
+          },
+          {
+            "key": "***",
+            "value": {
+              "type": 0,
+              "file": 1,
+              "line": 100,
+              "col": 28,
+              "lit": "./app"
+            }
+          }
+        ]
+      },
+      "condition": "success() && (steps.gate.outputs.run == 'true')",
+      "id": "9c370128-f055-426d-8aae-93da1e1f1713",
+      "name": "__run_2"
+    },
+    {
+      "type": "action",
+      "reference": {
+        "type": "script"
+      },
+      "displayNameToken": {
+        "type": 0,
+        "file": 1,
+        "line": 107,
+        "col": 15,
+        "lit": "Example cleanup"
+      },
+      "contextName": "__run_3",
+      "inputs": {
+        "type": 2,
+        "map": [
+          {
+            "key": "***",
+            "value": {
+              "type": 0,
+              "file": 1,
+              "line": 110,
+              "col": 14,
+              "lit": "bash .github/scripts/cleanup.sh"
+            }
+          },
+          {
+            "key": "***",
+            "value": {
+              "type": 0,
+              "file": 1,
+              "line": 109,
+              "col": 16,
+              "lit": "bash"
+            }
+          }
+        ]
+      },
+      "condition": "always()",
+      "id": "d76226f1-9362-4724-b3c6-d984c071ec8b",
+      "name": "__run_3"
+    }
+  ],
+  "variables": {
+    "Actions.EnableHttpRedirects": {
+      "value": "true"
+    },
+    "DistributedTask.AddWarningToNode12Action": {
+      "value": "true"
+    },
+    "DistributedTask.AddWarningToNode16Action": {
+      "value": "true"
+    },
+    "DistributedTask.AllowRunnerContainerHooks": {
+      "value": "true"
+    },
+    "DistributedTask.DeprecateStepOutputCommands": {
+      "value": "true"
+    },
+    "DistributedTask.DetailUntarFailure": {
+      "value": "true"
+    },
+    "DistributedTask.EnableCompositeActions": {
+      "value": "true"
+    },
+    "DistributedTask.EnableJobServerQueueTelemetry": {
+      "value": "true"
+    },
+    "DistributedTask.EnhancedAnnotations": {
+      "value": "true"
+    },
+    "DistributedTask.ForceGithubJavascriptActionsToNode16": {
+      "value": "true"
+    },
+    "DistributedTask.ForceGithubJavascriptActionsToNode20": {
+      "value": "true"
+    },
+    "DistributedTask.LogTemplateErrorsAsDebugMessages": {
+      "value": "true"
+    },
+    "DistributedTask.MarkJobAsFailedOnWorkerCrash": {
+      "value": "true"
+    },
+    "DistributedTask.NewActionMetadata": {
+      "value": "true"
+    },
+    "DistributedTask.UploadStepSummary": {
+      "value": "true"
+    },
+    "DistributedTask.UseActionArchiveCache": {
+      "value": "true"
+    },
+    "DistributedTask.UseWhich2": {
+      "value": "true"
+    },
+    "RunService.FixEmbeddedIssues": {
+      "value": "true"
+    },
+    "actions.runner.requirenode24": {
+      "value": "true"
+    },
+    "actions.runner.usenode24bydefault": {
+      "value": "true"
+    },
+    "actions.runner.warnonnode20": {
+      "value": "true"
+    },
+    "actions_add_check_run_id_to_job_context": {
+      "value": "true"
+    },
+    "actions_batch_action_resolution": {
+      "value": "false"
+    },
+    "actions_cache_mode": {
+      "value": "write"
+    },
+    "actions_container_action_runner_temp": {
+      "value": "true"
+    },
+    "actions_display_helpful_actions_download_errors": {
+      "value": "true"
+    },
+    "actions_runner_allow_artifacts_file": {
+      "value": "true"
+    },
+    "actions_runner_compare_workflow_parser": {
+      "value": "false"
+    },
+    "actions_runner_deprecate_linux_arm32": {
+      "value": "true"
+    },
+    "actions_runner_emit_composite_markers": {
+      "value": "true"
+    },
+    "actions_runner_kill_linux_arm32": {
+      "value": "true"
+    },
+    "actions_runner_node20_removal_date": {
+      "value": "September 23rd, 2026"
+    },
+    "actions_runner_node24_default_date": {
+      "value": "June 16th, 2026"
+    },
+    "actions_self_repository": {
+      "value": "true"
+    },
+    "actions_service_container_command": {
+      "value": "true"
+    },
+    "actions_set_orchestration_id_env_for_actions": {
+      "value": "true"
+    },
+    "actions_skip_retry_complete_job_upon_known_errors": {
+      "value": "true"
+    },
+    "actions_snapshot_preflight_hosted_runner_check": {
+      "value": "false"
+    },
+    "actions_snapshot_preflight_image_gen_pool_check": {
+      "value": "false"
+    },
+    "actions_use_bearer_token_for_codeload": {
+      "value": "false"
+    },
+    "actions_uses_cache_service_v2": {
+      "value": "true"
+    },
+    "github_token": {
+      "value": "***",
+      "isSecret": true
+    },
+    "system.from_run_service": {
+      "value": "true"
+    },
+    "system.github.job": {
+      "value": "example-job"
+    },
+    "system.github.launch_endpoint": {
+      "value": "https://redacted.invalid/"
+    },
+    "system.github.results_endpoint": {
+      "value": "https://redacted.invalid/"
+    },
+    "system.github.results_upload_with_sdk": {
+      "value": "true"
+    },
+    "system.github.token": {
+      "value": "***",
+      "isSecret": true
+    },
+    "system.github.token.permissions": {
+      "value": "{\"Contents\":\"read\",\"Metadata\":\"read\"}"
+    },
+    "system.orchestrationId": {
+      "value": "ab6b2ef3-1c12-8497-a919-4c7869e9df0d.example-job.__default"
+    },
+    "system.phaseDisplayName": {
+      "value": "Example job"
+    },
+    "system.runner.brokerwebsocketprobeurl": {
+      "value": "https://redacted.invalid/"
+    },
+    "system.runner.lowdiskspacethreshold": {
+      "value": "100"
+    },
+    "system.runnerEnvironment": {
+      "value": "self-hosted"
+    },
+    "system.runnerGroupName": {
+      "value": "default"
+    }
+  },
+  "messageType": "RunnerJobRequest",
+  "plan": {
+    "scopeIdentifier": "00000000-0000-0000-0000-000000000000",
+    "planType": "actions",
+    "version": 0,
+    "planId": "ab6b2ef3-1c12-8497-a919-4c7869e9df0d",
+    "planGroup": null,
+    "artifactUri": null,
+    "artifactLocation": null,
+    "definition": null,
+    "owner": null
+  },
+  "timeline": {
+    "id": "ab6b2ef3-1c12-8497-a919-4c7869e9df0d",
+    "changeId": 0,
+    "location": null
+  },
+  "jobId": "18fe7bc0-0113-5d64-92e5-7fe12c65bb7c",
+  "jobDisplayName": "Example job",
+  "jobName": "__default",
+  "requestId": 0,
+  "lockedUntil": "0001-01-01T00:00:00",
+  "resources": {
+    "endpoints": [
+      {
+        "data": {
+          "ServerId": "",
+          "ServerName": "",
+          "CacheServerUrl": "https://redacted.invalid/",
+          "FeedStreamUrl": "https://redacted.invalid/",
+          "ResultsServiceUrl": "https://redacted.invalid/",
+          "PipelinesServiceUrl": "https://redacted.invalid/",
+          "GenerateIdTokenUrl": "",
+          "ConnectivityChecks": "https://redacted.invalid/",
+          "ConnectivityAndDNSChecks": ""
+        },
+        "name": "SystemVssConnection",
+        "url": "https://redacted.invalid/",
+        "authorization": {
+          "parameters": {
+            "AccessToken": "***"
+          },
+          "scheme": "OAuth"
+        },
+        "isShared": false,
+        "isReady": true
+      }
+    ]
+  },
+  "contextData": {
+    "github": {
+      "t": 2,
+      "d": [
+        {
+          "k": "ref",
+          "v": "refs/pull/3537/merge"
+        },
+        {
+          "k": "sha",
+          "v": "f8e261c51da4b5a0a7d0743f953afad3a0d3bb42"
+        },
+        {
+          "k": "repository",
+          "v": "example-org/example-app"
+        },
+        {
+          "k": "repository_owner",
+          "v": "example-org"
+        },
+        {
+          "k": "repository_owner_id",
+          "v": "1000003"
+        },
+        {
+          "k": "repositoryUrl",
+          "v": "https://redacted.invalid/"
+        },
+        {
+          "k": "run_id",
+          "v": "46397299127"
+        },
+        {
+          "k": "run_number",
+          "v": "2585"
+        },
+        {
+          "k": "retention_days",
+          "v": "7"
+        },
+        {
+          "k": "run_attempt",
+          "v": "1"
+        },
+        {
+          "k": "artifact_cache_size_limit",
+          "v": "10"
+        },
+        {
+          "k": "repository_visibility",
+          "v": "private"
+        },
+        {
+          "k": "actor_id",
+          "v": "1000002"
+        },
+        {
+          "k": "actor",
+          "v": "example-user"
+        },
+        {
+          "k": "workflow",
+          "v": "Example Workflow"
+        },
+        {
+          "k": "head_ref",
+          "v": "example-branch"
+        },
+        {
+          "k": "base_ref",
+          "v": "main"
+        },
+        {
+          "k": "event_name",
+          "v": "pull_request"
+        },
+        {
+          "k": "server_url",
+          "v": "https://redacted.invalid/"
+        },
+        {
+          "k": "api_url",
+          "v": "https://redacted.invalid/"
+        },
+        {
+          "k": "graphql_url",
+          "v": "https://redacted.invalid/"
+        },
+        {
+          "k": "ref_name",
+          "v": "3537/merge"
+        },
+        {
+          "k": "ref_protected",
+          "v": false
+        },
+        {
+          "k": "ref_type",
+          "v": "branch"
+        },
+        {
+          "k": "secret_source",
+          "v": "***"
+        },
+        {
+          "k": "event",
+          "v": {
+            "t": 2,
+            "d": [
+              {
+                "k": "action",
+                "v": "opened"
+              },
+              {
+                "k": "number",
+                "v": 3537.0
+              },
+              {
+                "k": "organization",
+                "v": {
+                  "t": 2,
+                  "d": [
+                    {
+                      "k": "avatar_url",
+                      "v": "https://redacted.invalid/"
+                    },
+                    {
+                      "k": "description",
+                      "v": ""
+                    },
+                    {
+                      "k": "events_url",
+                      "v": "https://redacted.invalid/"
+                    },
+                    {
+                      "k": "hooks_url",
+                      "v": "https://redacted.invalid/"
+                    },
+                    {
+                      "k": "id",
+                      "v": 1000003.0
+                    },
+                    {
+                      "k": "issues_url",
+                      "v": "https://redacted.invalid/"
+                    },
+                    {
+                      "k": "login",
+                      "v": "example-org"
+                    },
+                    {
+                      "k": "members_url",
+                      "v": "https://redacted.invalid/"
+                    },
+                    {
+                      "k": "node_id",
+                      "v": "O_example_org"
+                    },
+                    {
+                      "k": "public_members_url",
+                      "v": "https://redacted.invalid/"
+                    },
+                    {
+                      "k": "repos_url",
+                      "v": "https://redacted.invalid/"
+                    },
+                    {
+                      "k": "url",
+                      "v": "https://redacted.invalid/"
+                    }
+                  ]
+                }
+              },
+              {
+                "k": "pull_request",
+                "v": {
+                  "t": 2,
+                  "d": [
+                    {
+                      "k": "_links",
+                      "v": {
+                        "t": 2,
+                        "d": [
+                          {
+                            "k": "comments",
+                            "v": {
+                              "t": 2,
+                              "d": [
+                                {
+                                  "k": "href",
+                                  "v": "https://redacted.invalid/"
+                                }
+                              ]
+                            }
+                          },
+                          {
+                            "k": "commits",
+                            "v": {
+                              "t": 2,
+                              "d": [
+                                {
+                                  "k": "href",
+                                  "v": "https://redacted.invalid/"
+                                }
+                              ]
+                            }
+                          },
+                          {
+                            "k": "html",
+                            "v": {
+                              "t": 2,
+                              "d": [
+                                {
+                                  "k": "href",
+                                  "v": "https://redacted.invalid/"
+                                }
+                              ]
+                            }
+                          },
+                          {
+                            "k": "issue",
+                            "v": {
+                              "t": 2,
+                              "d": [
+                                {
+                                  "k": "href",
+                                  "v": "https://redacted.invalid/"
+                                }
+                              ]
+                            }
+                          },
+                          {
+                            "k": "review_comment",
+                            "v": {
+                              "t": 2,
+                              "d": [
+                                {
+                                  "k": "href",
+                                  "v": "https://redacted.invalid/"
+                                }
+                              ]
+                            }
+                          },
+                          {
+                            "k": "review_comments",
+                            "v": {
+                              "t": 2,
+                              "d": [
+                                {
+                                  "k": "href",
+                                  "v": "https://redacted.invalid/"
+                                }
+                              ]
+                            }
+                          },
+                          {
+                            "k": "self",
+                            "v": {
+                              "t": 2,
+                              "d": [
+                                {
+                                  "k": "href",
+                                  "v": "https://redacted.invalid/"
+                                }
+                              ]
+                            }
+                          },
+                          {
+                            "k": "statuses",
+                            "v": {
+                              "t": 2,
+                              "d": [
+                                {
+                                  "k": "href",
+                                  "v": "https://redacted.invalid/"
+                                }
+                              ]
+                            }
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "k": "active_lock_reason",
+                      "v": null
+                    },
+                    {
+                      "k": "additions",
+                      "v": 118.0
+                    },
+                    {
+                      "k": "assignee",
+                      "v": null
+                    },
+                    {
+                      "k": "assignees",
+                      "v": {
+                        "t": 1
+                      }
+                    },
+                    {
+                      "k": "author_association",
+                      "v": "COLLABORATOR"
+                    },
+                    {
+                      "k": "auto_merge",
+                      "v": null
+                    },
+                    {
+                      "k": "base",
+                      "v": {
+                        "t": 2,
+                        "d": [
+                          {
+                            "k": "label",
+                            "v": "example-org:main"
+                          },
+                          {
+                            "k": "ref",
+                            "v": "main"
+                          },
+                          {
+                            "k": "repo",
+                            "v": {
+                              "t": 2,
+                              "d": [
+                                {
+                                  "k": "allow_auto_merge",
+                                  "v": true
+                                },
+                                {
+                                  "k": "allow_forking",
+                                  "v": false
+                                },
+                                {
+                                  "k": "allow_merge_commit",
+                                  "v": true
+                                },
+                                {
+                                  "k": "allow_rebase_merge",
+                                  "v": true
+                                },
+                                {
+                                  "k": "allow_squash_merge",
+                                  "v": true
+                                },
+                                {
+                                  "k": "allow_update_branch",
+                                  "v": false
+                                },
+                                {
+                                  "k": "archive_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "archived",
+                                  "v": false
+                                },
+                                {
+                                  "k": "assignees_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "blobs_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "branches_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "clone_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "collaborators_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "comments_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "commits_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "compare_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "contents_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "contributors_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "created_at",
+                                  "v": "2025-07-18T09:16:12Z"
+                                },
+                                {
+                                  "k": "default_branch",
+                                  "v": "main"
+                                },
+                                {
+                                  "k": "delete_branch_on_merge",
+                                  "v": true
+                                },
+                                {
+                                  "k": "deployments_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "description",
+                                  "v": null
+                                },
+                                {
+                                  "k": "disabled",
+                                  "v": false
+                                },
+                                {
+                                  "k": "downloads_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "events_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "fork",
+                                  "v": false
+                                },
+                                {
+                                  "k": "forks",
+                                  "v": 0.0
+                                },
+                                {
+                                  "k": "forks_count",
+                                  "v": 0.0
+                                },
+                                {
+                                  "k": "forks_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "full_name",
+                                  "v": "example-org/example-app"
+                                },
+                                {
+                                  "k": "git_commits_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "git_refs_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "git_tags_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "git_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "has_discussions",
+                                  "v": false
+                                },
+                                {
+                                  "k": "has_downloads",
+                                  "v": false
+                                },
+                                {
+                                  "k": "has_issues",
+                                  "v": true
+                                },
+                                {
+                                  "k": "has_pages",
+                                  "v": false
+                                },
+                                {
+                                  "k": "has_projects",
+                                  "v": true
+                                },
+                                {
+                                  "k": "has_pull_requests",
+                                  "v": true
+                                },
+                                {
+                                  "k": "has_wiki",
+                                  "v": true
+                                },
+                                {
+                                  "k": "homepage",
+                                  "v": null
+                                },
+                                {
+                                  "k": "hooks_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "html_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "id",
+                                  "v": 1000001.0
+                                },
+                                {
+                                  "k": "is_template",
+                                  "v": false
+                                },
+                                {
+                                  "k": "issue_comment_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "issue_events_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "issues_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "keys_url",
+                                  "v": "***"
+                                },
+                                {
+                                  "k": "labels_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "language",
+                                  "v": "TypeScript"
+                                },
+                                {
+                                  "k": "languages_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "license",
+                                  "v": null
+                                },
+                                {
+                                  "k": "merge_commit_message",
+                                  "v": "PR_TITLE"
+                                },
+                                {
+                                  "k": "merge_commit_title",
+                                  "v": "MERGE_MESSAGE"
+                                },
+                                {
+                                  "k": "merges_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "milestones_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "mirror_url",
+                                  "v": null
+                                },
+                                {
+                                  "k": "name",
+                                  "v": "example-app"
+                                },
+                                {
+                                  "k": "node_id",
+                                  "v": "R_example_repo"
+                                },
+                                {
+                                  "k": "notifications_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "open_issues",
+                                  "v": 199.0
+                                },
+                                {
+                                  "k": "open_issues_count",
+                                  "v": 199.0
+                                },
+                                {
+                                  "k": "owner",
+                                  "v": {
+                                    "t": 2,
+                                    "d": [
+                                      {
+                                        "k": "avatar_url",
+                                        "v": "https://redacted.invalid/"
+                                      },
+                                      {
+                                        "k": "events_url",
+                                        "v": "https://redacted.invalid/"
+                                      },
+                                      {
+                                        "k": "followers_url",
+                                        "v": "https://redacted.invalid/"
+                                      },
+                                      {
+                                        "k": "following_url",
+                                        "v": "https://redacted.invalid/"
+                                      },
+                                      {
+                                        "k": "gists_url",
+                                        "v": "https://redacted.invalid/"
+                                      },
+                                      {
+                                        "k": "gravatar_id",
+                                        "v": ""
+                                      },
+                                      {
+                                        "k": "html_url",
+                                        "v": "https://redacted.invalid/"
+                                      },
+                                      {
+                                        "k": "id",
+                                        "v": 1000003.0
+                                      },
+                                      {
+                                        "k": "login",
+                                        "v": "example-org"
+                                      },
+                                      {
+                                        "k": "node_id",
+                                        "v": "O_example_org"
+                                      },
+                                      {
+                                        "k": "organizations_url",
+                                        "v": "https://redacted.invalid/"
+                                      },
+                                      {
+                                        "k": "received_events_url",
+                                        "v": "https://redacted.invalid/"
+                                      },
+                                      {
+                                        "k": "repos_url",
+                                        "v": "https://redacted.invalid/"
+                                      },
+                                      {
+                                        "k": "site_admin",
+                                        "v": false
+                                      },
+                                      {
+                                        "k": "starred_url",
+                                        "v": "https://redacted.invalid/"
+                                      },
+                                      {
+                                        "k": "subscriptions_url",
+                                        "v": "https://redacted.invalid/"
+                                      },
+                                      {
+                                        "k": "type",
+                                        "v": "Organization"
+                                      },
+                                      {
+                                        "k": "url",
+                                        "v": "https://redacted.invalid/"
+                                      },
+                                      {
+                                        "k": "user_view_type",
+                                        "v": "public"
+                                      }
+                                    ]
+                                  }
+                                },
+                                {
+                                  "k": "private",
+                                  "v": true
+                                },
+                                {
+                                  "k": "pull_request_creation_policy",
+                                  "v": "collaborators_only"
+                                },
+                                {
+                                  "k": "pulls_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "pushed_at",
+                                  "v": "2026-11-30T10:09:12Z"
+                                },
+                                {
+                                  "k": "releases_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "size",
+                                  "v": 77010.0
+                                },
+                                {
+                                  "k": "squash_merge_commit_message",
+                                  "v": "COMMIT_MESSAGES"
+                                },
+                                {
+                                  "k": "squash_merge_commit_title",
+                                  "v": "COMMIT_OR_PR_TITLE"
+                                },
+                                {
+                                  "k": "ssh_url",
+                                  "v": "git@github.com:example-org/example-app.git"
+                                },
+                                {
+                                  "k": "stargazers_count",
+                                  "v": 1.0
+                                },
+                                {
+                                  "k": "stargazers_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "statuses_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "subscribers_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "subscription_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "svn_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "tags_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "teams_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "topics",
+                                  "v": {
+                                    "t": 1
+                                  }
+                                },
+                                {
+                                  "k": "trees_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "updated_at",
+                                  "v": "2026-11-29T18:03:51Z"
+                                },
+                                {
+                                  "k": "url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "use_squash_pr_title_as_default",
+                                  "v": false
+                                },
+                                {
+                                  "k": "visibility",
+                                  "v": "private"
+                                },
+                                {
+                                  "k": "watchers",
+                                  "v": 1.0
+                                },
+                                {
+                                  "k": "watchers_count",
+                                  "v": 1.0
+                                },
+                                {
+                                  "k": "web_commit_signoff_required",
+                                  "v": false
+                                }
+                              ]
+                            }
+                          },
+                          {
+                            "k": "sha",
+                            "v": "34e5a524f50ce01bf5922452a9c25c3fd580cb58"
+                          },
+                          {
+                            "k": "user",
+                            "v": {
+                              "t": 2,
+                              "d": [
+                                {
+                                  "k": "avatar_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "events_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "followers_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "following_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "gists_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "gravatar_id",
+                                  "v": ""
+                                },
+                                {
+                                  "k": "html_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "id",
+                                  "v": 1000003.0
+                                },
+                                {
+                                  "k": "login",
+                                  "v": "example-org"
+                                },
+                                {
+                                  "k": "node_id",
+                                  "v": "O_example_org"
+                                },
+                                {
+                                  "k": "organizations_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "received_events_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "repos_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "site_admin",
+                                  "v": false
+                                },
+                                {
+                                  "k": "starred_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "subscriptions_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "type",
+                                  "v": "Organization"
+                                },
+                                {
+                                  "k": "url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "user_view_type",
+                                  "v": "public"
+                                }
+                              ]
+                            }
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "k": "body",
+                      "v": "Example body."
+                    },
+                    {
+                      "k": "changed_files",
+                      "v": 3.0
+                    },
+                    {
+                      "k": "closed_at",
+                      "v": null
+                    },
+                    {
+                      "k": "comments",
+                      "v": 0.0
+                    },
+                    {
+                      "k": "comments_url",
+                      "v": "https://redacted.invalid/"
+                    },
+                    {
+                      "k": "commits",
+                      "v": 1.0
+                    },
+                    {
+                      "k": "commits_url",
+                      "v": "https://redacted.invalid/"
+                    },
+                    {
+                      "k": "created_at",
+                      "v": "2026-11-30T10:09:17Z"
+                    },
+                    {
+                      "k": "deletions",
+                      "v": 11.0
+                    },
+                    {
+                      "k": "diff_url",
+                      "v": "https://redacted.invalid/"
+                    },
+                    {
+                      "k": "draft",
+                      "v": false
+                    },
+                    {
+                      "k": "head",
+                      "v": {
+                        "t": 2,
+                        "d": [
+                          {
+                            "k": "label",
+                            "v": "example-org:example-branch"
+                          },
+                          {
+                            "k": "ref",
+                            "v": "example-branch"
+                          },
+                          {
+                            "k": "repo",
+                            "v": {
+                              "t": 2,
+                              "d": [
+                                {
+                                  "k": "allow_auto_merge",
+                                  "v": true
+                                },
+                                {
+                                  "k": "allow_forking",
+                                  "v": false
+                                },
+                                {
+                                  "k": "allow_merge_commit",
+                                  "v": true
+                                },
+                                {
+                                  "k": "allow_rebase_merge",
+                                  "v": true
+                                },
+                                {
+                                  "k": "allow_squash_merge",
+                                  "v": true
+                                },
+                                {
+                                  "k": "allow_update_branch",
+                                  "v": false
+                                },
+                                {
+                                  "k": "archive_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "archived",
+                                  "v": false
+                                },
+                                {
+                                  "k": "assignees_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "blobs_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "branches_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "clone_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "collaborators_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "comments_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "commits_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "compare_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "contents_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "contributors_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "created_at",
+                                  "v": "2025-07-18T09:16:12Z"
+                                },
+                                {
+                                  "k": "default_branch",
+                                  "v": "main"
+                                },
+                                {
+                                  "k": "delete_branch_on_merge",
+                                  "v": true
+                                },
+                                {
+                                  "k": "deployments_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "description",
+                                  "v": null
+                                },
+                                {
+                                  "k": "disabled",
+                                  "v": false
+                                },
+                                {
+                                  "k": "downloads_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "events_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "fork",
+                                  "v": false
+                                },
+                                {
+                                  "k": "forks",
+                                  "v": 0.0
+                                },
+                                {
+                                  "k": "forks_count",
+                                  "v": 0.0
+                                },
+                                {
+                                  "k": "forks_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "full_name",
+                                  "v": "example-org/example-app"
+                                },
+                                {
+                                  "k": "git_commits_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "git_refs_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "git_tags_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "git_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "has_discussions",
+                                  "v": false
+                                },
+                                {
+                                  "k": "has_downloads",
+                                  "v": false
+                                },
+                                {
+                                  "k": "has_issues",
+                                  "v": true
+                                },
+                                {
+                                  "k": "has_pages",
+                                  "v": false
+                                },
+                                {
+                                  "k": "has_projects",
+                                  "v": true
+                                },
+                                {
+                                  "k": "has_pull_requests",
+                                  "v": true
+                                },
+                                {
+                                  "k": "has_wiki",
+                                  "v": true
+                                },
+                                {
+                                  "k": "homepage",
+                                  "v": null
+                                },
+                                {
+                                  "k": "hooks_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "html_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "id",
+                                  "v": 1000001.0
+                                },
+                                {
+                                  "k": "is_template",
+                                  "v": false
+                                },
+                                {
+                                  "k": "issue_comment_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "issue_events_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "issues_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "keys_url",
+                                  "v": "***"
+                                },
+                                {
+                                  "k": "labels_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "language",
+                                  "v": "TypeScript"
+                                },
+                                {
+                                  "k": "languages_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "license",
+                                  "v": null
+                                },
+                                {
+                                  "k": "merge_commit_message",
+                                  "v": "PR_TITLE"
+                                },
+                                {
+                                  "k": "merge_commit_title",
+                                  "v": "MERGE_MESSAGE"
+                                },
+                                {
+                                  "k": "merges_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "milestones_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "mirror_url",
+                                  "v": null
+                                },
+                                {
+                                  "k": "name",
+                                  "v": "example-app"
+                                },
+                                {
+                                  "k": "node_id",
+                                  "v": "R_example_repo"
+                                },
+                                {
+                                  "k": "notifications_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "open_issues",
+                                  "v": 199.0
+                                },
+                                {
+                                  "k": "open_issues_count",
+                                  "v": 199.0
+                                },
+                                {
+                                  "k": "owner",
+                                  "v": {
+                                    "t": 2,
+                                    "d": [
+                                      {
+                                        "k": "avatar_url",
+                                        "v": "https://redacted.invalid/"
+                                      },
+                                      {
+                                        "k": "events_url",
+                                        "v": "https://redacted.invalid/"
+                                      },
+                                      {
+                                        "k": "followers_url",
+                                        "v": "https://redacted.invalid/"
+                                      },
+                                      {
+                                        "k": "following_url",
+                                        "v": "https://redacted.invalid/"
+                                      },
+                                      {
+                                        "k": "gists_url",
+                                        "v": "https://redacted.invalid/"
+                                      },
+                                      {
+                                        "k": "gravatar_id",
+                                        "v": ""
+                                      },
+                                      {
+                                        "k": "html_url",
+                                        "v": "https://redacted.invalid/"
+                                      },
+                                      {
+                                        "k": "id",
+                                        "v": 1000003.0
+                                      },
+                                      {
+                                        "k": "login",
+                                        "v": "example-org"
+                                      },
+                                      {
+                                        "k": "node_id",
+                                        "v": "O_example_org"
+                                      },
+                                      {
+                                        "k": "organizations_url",
+                                        "v": "https://redacted.invalid/"
+                                      },
+                                      {
+                                        "k": "received_events_url",
+                                        "v": "https://redacted.invalid/"
+                                      },
+                                      {
+                                        "k": "repos_url",
+                                        "v": "https://redacted.invalid/"
+                                      },
+                                      {
+                                        "k": "site_admin",
+                                        "v": false
+                                      },
+                                      {
+                                        "k": "starred_url",
+                                        "v": "https://redacted.invalid/"
+                                      },
+                                      {
+                                        "k": "subscriptions_url",
+                                        "v": "https://redacted.invalid/"
+                                      },
+                                      {
+                                        "k": "type",
+                                        "v": "Organization"
+                                      },
+                                      {
+                                        "k": "url",
+                                        "v": "https://redacted.invalid/"
+                                      },
+                                      {
+                                        "k": "user_view_type",
+                                        "v": "public"
+                                      }
+                                    ]
+                                  }
+                                },
+                                {
+                                  "k": "private",
+                                  "v": true
+                                },
+                                {
+                                  "k": "pull_request_creation_policy",
+                                  "v": "collaborators_only"
+                                },
+                                {
+                                  "k": "pulls_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "pushed_at",
+                                  "v": "2026-11-30T10:09:12Z"
+                                },
+                                {
+                                  "k": "releases_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "size",
+                                  "v": 77010.0
+                                },
+                                {
+                                  "k": "squash_merge_commit_message",
+                                  "v": "COMMIT_MESSAGES"
+                                },
+                                {
+                                  "k": "squash_merge_commit_title",
+                                  "v": "COMMIT_OR_PR_TITLE"
+                                },
+                                {
+                                  "k": "ssh_url",
+                                  "v": "git@github.com:example-org/example-app.git"
+                                },
+                                {
+                                  "k": "stargazers_count",
+                                  "v": 1.0
+                                },
+                                {
+                                  "k": "stargazers_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "statuses_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "subscribers_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "subscription_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "svn_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "tags_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "teams_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "topics",
+                                  "v": {
+                                    "t": 1
+                                  }
+                                },
+                                {
+                                  "k": "trees_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "updated_at",
+                                  "v": "2026-11-29T18:03:51Z"
+                                },
+                                {
+                                  "k": "url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "use_squash_pr_title_as_default",
+                                  "v": false
+                                },
+                                {
+                                  "k": "visibility",
+                                  "v": "private"
+                                },
+                                {
+                                  "k": "watchers",
+                                  "v": 1.0
+                                },
+                                {
+                                  "k": "watchers_count",
+                                  "v": 1.0
+                                },
+                                {
+                                  "k": "web_commit_signoff_required",
+                                  "v": false
+                                }
+                              ]
+                            }
+                          },
+                          {
+                            "k": "sha",
+                            "v": "69713cf19c265204b535160f3702570fb68c60b8"
+                          },
+                          {
+                            "k": "user",
+                            "v": {
+                              "t": 2,
+                              "d": [
+                                {
+                                  "k": "avatar_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "events_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "followers_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "following_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "gists_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "gravatar_id",
+                                  "v": ""
+                                },
+                                {
+                                  "k": "html_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "id",
+                                  "v": 1000003.0
+                                },
+                                {
+                                  "k": "login",
+                                  "v": "example-org"
+                                },
+                                {
+                                  "k": "node_id",
+                                  "v": "O_example_org"
+                                },
+                                {
+                                  "k": "organizations_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "received_events_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "repos_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "site_admin",
+                                  "v": false
+                                },
+                                {
+                                  "k": "starred_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "subscriptions_url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "type",
+                                  "v": "Organization"
+                                },
+                                {
+                                  "k": "url",
+                                  "v": "https://redacted.invalid/"
+                                },
+                                {
+                                  "k": "user_view_type",
+                                  "v": "public"
+                                }
+                              ]
+                            }
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "k": "html_url",
+                      "v": "https://redacted.invalid/"
+                    },
+                    {
+                      "k": "id",
+                      "v": 1000004.0
+                    },
+                    {
+                      "k": "issue_url",
+                      "v": "https://redacted.invalid/"
+                    },
+                    {
+                      "k": "labels",
+                      "v": {
+                        "t": 1
+                      }
+                    },
+                    {
+                      "k": "locked",
+                      "v": false
+                    },
+                    {
+                      "k": "maintainer_can_modify",
+                      "v": false
+                    },
+                    {
+                      "k": "merge_commit_sha",
+                      "v": null
+                    },
+                    {
+                      "k": "mergeable",
+                      "v": null
+                    },
+                    {
+                      "k": "mergeable_state",
+                      "v": "unknown"
+                    },
+                    {
+                      "k": "merged",
+                      "v": false
+                    },
+                    {
+                      "k": "merged_at",
+                      "v": null
+                    },
+                    {
+                      "k": "merged_by",
+                      "v": null
+                    },
+                    {
+                      "k": "milestone",
+                      "v": null
+                    },
+                    {
+                      "k": "node_id",
+                      "v": "PR_example_pr"
+                    },
+                    {
+                      "k": "number",
+                      "v": 3537.0
+                    },
+                    {
+                      "k": "patch_url",
+                      "v": "https://redacted.invalid/"
+                    },
+                    {
+                      "k": "rebaseable",
+                      "v": null
+                    },
+                    {
+                      "k": "requested_reviewers",
+                      "v": {
+                        "t": 1
+                      }
+                    },
+                    {
+                      "k": "requested_teams",
+                      "v": {
+                        "t": 1
+                      }
+                    },
+                    {
+                      "k": "review_comment_url",
+                      "v": "https://redacted.invalid/"
+                    },
+                    {
+                      "k": "review_comments",
+                      "v": 0.0
+                    },
+                    {
+                      "k": "review_comments_url",
+                      "v": "https://redacted.invalid/"
+                    },
+                    {
+                      "k": "state",
+                      "v": "open"
+                    },
+                    {
+                      "k": "statuses_url",
+                      "v": "https://redacted.invalid/"
+                    },
+                    {
+                      "k": "title",
+                      "v": "Example change"
+                    },
+                    {
+                      "k": "updated_at",
+                      "v": "2026-11-30T10:09:17Z"
+                    },
+                    {
+                      "k": "url",
+                      "v": "https://redacted.invalid/"
+                    },
+                    {
+                      "k": "user",
+                      "v": {
+                        "t": 2,
+                        "d": [
+                          {
+                            "k": "avatar_url",
+                            "v": "https://redacted.invalid/"
+                          },
+                          {
+                            "k": "events_url",
+                            "v": "https://redacted.invalid/"
+                          },
+                          {
+                            "k": "followers_url",
+                            "v": "https://redacted.invalid/"
+                          },
+                          {
+                            "k": "following_url",
+                            "v": "https://redacted.invalid/"
+                          },
+                          {
+                            "k": "gists_url",
+                            "v": "https://redacted.invalid/"
+                          },
+                          {
+                            "k": "gravatar_id",
+                            "v": ""
+                          },
+                          {
+                            "k": "html_url",
+                            "v": "https://redacted.invalid/"
+                          },
+                          {
+                            "k": "id",
+                            "v": 1000002.0
+                          },
+                          {
+                            "k": "login",
+                            "v": "example-user"
+                          },
+                          {
+                            "k": "node_id",
+                            "v": "U_example_user"
+                          },
+                          {
+                            "k": "organizations_url",
+                            "v": "https://redacted.invalid/"
+                          },
+                          {
+                            "k": "received_events_url",
+                            "v": "https://redacted.invalid/"
+                          },
+                          {
+                            "k": "repos_url",
+                            "v": "https://redacted.invalid/"
+                          },
+                          {
+                            "k": "site_admin",
+                            "v": false
+                          },
+                          {
+                            "k": "starred_url",
+                            "v": "https://redacted.invalid/"
+                          },
+                          {
+                            "k": "subscriptions_url",
+                            "v": "https://redacted.invalid/"
+                          },
+                          {
+                            "k": "type",
+                            "v": "User"
+                          },
+                          {
+                            "k": "url",
+                            "v": "https://redacted.invalid/"
+                          },
+                          {
+                            "k": "user_view_type",
+                            "v": "public"
+                          }
+                        ]
+                      }
+                    }
+                  ]
+                }
+              },
+              {
+                "k": "repository",
+                "v": {
+                  "t": 2,
+                  "d": [
+                    {
+                      "k": "allow_forking",
+                      "v": false
+                    },
+                    {
+                      "k": "archive_url",
+                      "v": "https://redacted.invalid/"
+                    },
+                    {
+                      "k": "archived",
+                      "v": false
+                    },
+                    {
+                      "k": "assignees_url",
+                      "v": "https://redacted.invalid/"
+                    },
+                    {
+                      "k": "blobs_url",
+                      "v": "https://redacted.invalid/"
+                    },
+                    {
+                      "k": "branches_url",
+                      "v": "https://redacted.invalid/"
+                    },
+                    {
+                      "k": "clone_url",
+                      "v": "https://redacted.invalid/"
+                    },
+                    {
+                      "k": "collaborators_url",
+                      "v": "https://redacted.invalid/"
+                    },
+                    {
+                      "k": "comments_url",
+                      "v": "https://redacted.invalid/"
+                    },
+                    {
+                      "k": "commits_url",
+                      "v": "https://redacted.invalid/"
+                    },
+                    {
+                      "k": "compare_url",
+                      "v": "https://redacted.invalid/"
+                    },
+                    {
+                      "k": "contents_url",
+                      "v": "https://redacted.invalid/"
+                    },
+                    {
+                      "k": "contributors_url",
+                      "v": "https://redacted.invalid/"
+                    },
+                    {
+                      "k": "created_at",
+                      "v": "2025-07-18T09:16:12Z"
+                    },
+                    {
+                      "k": "custom_properties",
+                      "v": {
+                        "t": 2
+                      }
+                    },
+                    {
+                      "k": "default_branch",
+                      "v": "main"
+                    },
+                    {
+                      "k": "deployments_url",
+                      "v": "https://redacted.invalid/"
+                    },
+                    {
+                      "k": "description",
+                      "v": null
+                    },
+                    {
+                      "k": "disabled",
+                      "v": false
+                    },
+                    {
+                      "k": "downloads_url",
+                      "v": "https://redacted.invalid/"
+                    },
+                    {
+                      "k": "events_url",
+                      "v": "https://redacted.invalid/"
+                    },
+                    {
+                      "k": "fork",
+                      "v": false
+                    },
+                    {
+                      "k": "forks",
+                      "v": 0.0
+                    },
+                    {
+                      "k": "forks_count",
+                      "v": 0.0
+                    },
+                    {
+                      "k": "forks_url",
+                      "v": "https://redacted.invalid/"
+                    },
+                    {
+                      "k": "full_name",
+                      "v": "example-org/example-app"
+                    },
+                    {
+                      "k": "git_commits_url",
+                      "v": "https://redacted.invalid/"
+                    },
+                    {
+                      "k": "git_refs_url",
+                      "v": "https://redacted.invalid/"
+                    },
+                    {
+                      "k": "git_tags_url",
+                      "v": "https://redacted.invalid/"
+                    },
+                    {
+                      "k": "git_url",
+                      "v": "https://redacted.invalid/"
+                    },
+                    {
+                      "k": "has_discussions",
+                      "v": false
+                    },
+                    {
+                      "k": "has_downloads",
+                      "v": false
+                    },
+                    {
+                      "k": "has_issues",
+                      "v": true
+                    },
+                    {
+                      "k": "has_pages",
+                      "v": false
+                    },
+                    {
+                      "k": "has_projects",
+                      "v": true
+                    },
+                    {
+                      "k": "has_pull_requests",
+                      "v": true
+                    },
+                    {
+                      "k": "has_wiki",
+                      "v": true
+                    },
+                    {
+                      "k": "homepage",
+                      "v": null
+                    },
+                    {
+                      "k": "hooks_url",
+                      "v": "https://redacted.invalid/"
+                    },
+                    {
+                      "k": "html_url",
+                      "v": "https://redacted.invalid/"
+                    },
+                    {
+                      "k": "id",
+                      "v": 1000001.0
+                    },
+                    {
+                      "k": "is_template",
+                      "v": false
+                    },
+                    {
+                      "k": "issue_comment_url",
+                      "v": "https://redacted.invalid/"
+                    },
+                    {
+                      "k": "issue_events_url",
+                      "v": "https://redacted.invalid/"
+                    },
+                    {
+                      "k": "issues_url",
+                      "v": "https://redacted.invalid/"
+                    },
+                    {
+                      "k": "keys_url",
+                      "v": "***"
+                    },
+                    {
+                      "k": "labels_url",
+                      "v": "https://redacted.invalid/"
+                    },
+                    {
+                      "k": "language",
+                      "v": "TypeScript"
+                    },
+                    {
+                      "k": "languages_url",
+                      "v": "https://redacted.invalid/"
+                    },
+                    {
+                      "k": "license",
+                      "v": null
+                    },
+                    {
+                      "k": "merges_url",
+                      "v": "https://redacted.invalid/"
+                    },
+                    {
+                      "k": "milestones_url",
+                      "v": "https://redacted.invalid/"
+                    },
+                    {
+                      "k": "mirror_url",
+                      "v": null
+                    },
+                    {
+                      "k": "name",
+                      "v": "example-app"
+                    },
+                    {
+                      "k": "node_id",
+                      "v": "R_example_repo"
+                    },
+                    {
+                      "k": "notifications_url",
+                      "v": "https://redacted.invalid/"
+                    },
+                    {
+                      "k": "open_issues",
+                      "v": 199.0
+                    },
+                    {
+                      "k": "open_issues_count",
+                      "v": 199.0
+                    },
+                    {
+                      "k": "owner",
+                      "v": {
+                        "t": 2,
+                        "d": [
+                          {
+                            "k": "avatar_url",
+                            "v": "https://redacted.invalid/"
+                          },
+                          {
+                            "k": "events_url",
+                            "v": "https://redacted.invalid/"
+                          },
+                          {
+                            "k": "followers_url",
+                            "v": "https://redacted.invalid/"
+                          },
+                          {
+                            "k": "following_url",
+                            "v": "https://redacted.invalid/"
+                          },
+                          {
+                            "k": "gists_url",
+                            "v": "https://redacted.invalid/"
+                          },
+                          {
+                            "k": "gravatar_id",
+                            "v": ""
+                          },
+                          {
+                            "k": "html_url",
+                            "v": "https://redacted.invalid/"
+                          },
+                          {
+                            "k": "id",
+                            "v": 1000003.0
+                          },
+                          {
+                            "k": "login",
+                            "v": "example-org"
+                          },
+                          {
+                            "k": "node_id",
+                            "v": "O_example_org"
+                          },
+                          {
+                            "k": "organizations_url",
+                            "v": "https://redacted.invalid/"
+                          },
+                          {
+                            "k": "received_events_url",
+                            "v": "https://redacted.invalid/"
+                          },
+                          {
+                            "k": "repos_url",
+                            "v": "https://redacted.invalid/"
+                          },
+                          {
+                            "k": "site_admin",
+                            "v": false
+                          },
+                          {
+                            "k": "starred_url",
+                            "v": "https://redacted.invalid/"
+                          },
+                          {
+                            "k": "subscriptions_url",
+                            "v": "https://redacted.invalid/"
+                          },
+                          {
+                            "k": "type",
+                            "v": "Organization"
+                          },
+                          {
+                            "k": "url",
+                            "v": "https://redacted.invalid/"
+                          },
+                          {
+                            "k": "user_view_type",
+                            "v": "public"
+                          }
+                        ]
+                      }
+                    },
+                    {
+                      "k": "private",
+                      "v": true
+                    },
+                    {
+                      "k": "pull_request_creation_policy",
+                      "v": "collaborators_only"
+                    },
+                    {
+                      "k": "pulls_url",
+                      "v": "https://redacted.invalid/"
+                    },
+                    {
+                      "k": "pushed_at",
+                      "v": "2026-11-30T10:09:12Z"
+                    },
+                    {
+                      "k": "releases_url",
+                      "v": "https://redacted.invalid/"
+                    },
+                    {
+                      "k": "size",
+                      "v": 77010.0
+                    },
+                    {
+                      "k": "ssh_url",
+                      "v": "git@github.com:example-org/example-app.git"
+                    },
+                    {
+                      "k": "stargazers_count",
+                      "v": 1.0
+                    },
+                    {
+                      "k": "stargazers_url",
+                      "v": "https://redacted.invalid/"
+                    },
+                    {
+                      "k": "statuses_url",
+                      "v": "https://redacted.invalid/"
+                    },
+                    {
+                      "k": "subscribers_url",
+                      "v": "https://redacted.invalid/"
+                    },
+                    {
+                      "k": "subscription_url",
+                      "v": "https://redacted.invalid/"
+                    },
+                    {
+                      "k": "svn_url",
+                      "v": "https://redacted.invalid/"
+                    },
+                    {
+                      "k": "tags_url",
+                      "v": "https://redacted.invalid/"
+                    },
+                    {
+                      "k": "teams_url",
+                      "v": "https://redacted.invalid/"
+                    },
+                    {
+                      "k": "topics",
+                      "v": {
+                        "t": 1
+                      }
+                    },
+                    {
+                      "k": "trees_url",
+                      "v": "https://redacted.invalid/"
+                    },
+                    {
+                      "k": "updated_at",
+                      "v": "2026-11-29T18:03:51Z"
+                    },
+                    {
+                      "k": "url",
+                      "v": "https://redacted.invalid/"
+                    },
+                    {
+                      "k": "visibility",
+                      "v": "private"
+                    },
+                    {
+                      "k": "watchers",
+                      "v": 1.0
+                    },
+                    {
+                      "k": "watchers_count",
+                      "v": 1.0
+                    },
+                    {
+                      "k": "web_commit_signoff_required",
+                      "v": false
+                    }
+                  ]
+                }
+              },
+              {
+                "k": "sender",
+                "v": {
+                  "t": 2,
+                  "d": [
+                    {
+                      "k": "avatar_url",
+                      "v": "https://redacted.invalid/"
+                    },
+                    {
+                      "k": "events_url",
+                      "v": "https://redacted.invalid/"
+                    },
+                    {
+                      "k": "followers_url",
+                      "v": "https://redacted.invalid/"
+                    },
+                    {
+                      "k": "following_url",
+                      "v": "https://redacted.invalid/"
+                    },
+                    {
+                      "k": "gists_url",
+                      "v": "https://redacted.invalid/"
+                    },
+                    {
+                      "k": "gravatar_id",
+                      "v": ""
+                    },
+                    {
+                      "k": "html_url",
+                      "v": "https://redacted.invalid/"
+                    },
+                    {
+                      "k": "id",
+                      "v": 1000002.0
+                    },
+                    {
+                      "k": "login",
+                      "v": "example-user"
+                    },
+                    {
+                      "k": "node_id",
+                      "v": "U_example_user"
+                    },
+                    {
+                      "k": "organizations_url",
+                      "v": "https://redacted.invalid/"
+                    },
+                    {
+                      "k": "received_events_url",
+                      "v": "https://redacted.invalid/"
+                    },
+                    {
+                      "k": "repos_url",
+                      "v": "https://redacted.invalid/"
+                    },
+                    {
+                      "k": "site_admin",
+                      "v": false
+                    },
+                    {
+                      "k": "starred_url",
+                      "v": "https://redacted.invalid/"
+                    },
+                    {
+                      "k": "subscriptions_url",
+                      "v": "https://redacted.invalid/"
+                    },
+                    {
+                      "k": "type",
+                      "v": "User"
+                    },
+                    {
+                      "k": "url",
+                      "v": "https://redacted.invalid/"
+                    },
+                    {
+                      "k": "user_view_type",
+                      "v": "public"
+                    }
+                  ]
+                }
+              }
+            ]
+          }
+        },
+        {
+          "k": "workflow_ref",
+          "v": "example-org/example-app/.github/workflows/example.yml@refs/pull/3537/merge"
+        },
+        {
+          "k": "workflow_sha",
+          "v": "f8e261c51da4b5a0a7d0743f953afad3a0d3bb42"
+        },
+        {
+          "k": "repository_id",
+          "v": "1000001"
+        },
+        {
+          "k": "triggering_actor",
+          "v": "example-user"
+        }
+      ]
+    },
+    "inputs": {
+      "t": 2
+    },
+    "job": {
+      "t": 2,
+      "d": [
+        {
+          "k": "check_run_id",
+          "v": 141774462924.0
+        },
+        {
+          "k": "workflow_ref",
+          "v": "example-org/example-app/.github/workflows/example.yml@refs/pull/3537/merge"
+        },
+        {
+          "k": "workflow_sha",
+          "v": "f8e261c51da4b5a0a7d0743f953afad3a0d3bb42"
+        },
+        {
+          "k": "workflow_repository",
+          "v": "example-org/example-app"
+        },
+        {
+          "k": "workflow_file_path",
+          "v": ".github/workflows/example.yml"
+        }
+      ]
+    },
+    "matrix": null,
+    "needs": {
+      "t": 2
+    },
+    "strategy": {
+      "t": 2,
+      "d": [
+        {
+          "k": "fail-fast",
+          "v": true
+        },
+        {
+          "k": "job-index",
+          "v": 0.0
+        },
+        {
+          "k": "job-total",
+          "v": 1.0
+        },
+        {
+          "k": "max-parallel",
+          "v": 1.0
+        }
+      ]
+    },
+    "vars": {
+      "t": 2,
+      "d": [
+        {
+          "k": "EXAMPLE_MODE",
+          "v": "false"
+        },
+        {
+          "k": "EXAMPLE_FLAG",
+          "v": "true"
+        }
+      ]
+    }
+  },
+  "billingOwnerId": "O_example_org"
+}
+[2026-11-30 10:46:23Z INFO JobRunner] Job ID 18fe7bc0-0113-5d64-92e5-7fe12c65bb7c

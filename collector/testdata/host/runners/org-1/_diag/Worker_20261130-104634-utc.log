@@ -1,0 +1,67 @@
+[2026-11-30 10:46:34Z INFO HostContext] No proxy settings were found based on environmental variables (http_proxy/https_proxy/HTTP_PROXY/HTTPS_PROXY)
+[2026-11-30 10:46:34Z INFO HostContext] Well known directory 'Bin': '/home/git/runners/org-1/bin'
+[2026-11-30 10:46:34Z INFO HostContext] Well known directory 'Root': '/home/git/runners/org-1'
+[2026-11-30 10:46:34Z INFO HostContext] Well known config file 'Credentials': '/home/git/runners/org-1/.credentials'
+[2026-11-30 10:46:34Z INFO HostContext] Well known directory 'Bin': '/home/git/runners/org-1/bin'
+[2026-11-30 10:46:34Z INFO HostContext] Well known directory 'Root': '/home/git/runners/org-1'
+[2026-11-30 10:46:34Z INFO HostContext] Well known config file 'Runner': '/home/git/runners/org-1/.runner'
+[2026-11-30 10:46:34Z INFO Worker] Version: 2.338.2
+[2026-11-30 10:46:34Z INFO Worker] Commit: d1eb12d4b115c301201de27d667284e1a80f2ab5
+[2026-11-30 10:46:34Z INFO Worker] Culture: en-US
+[2026-11-30 10:46:34Z INFO Worker] UI Culture: en-US
+[2026-11-30 10:46:34Z INFO Worker] Waiting to receive the job message from the channel.
+[2026-11-30 10:46:34Z INFO ProcessChannel] Receiving message of length 39063, with hash '3ad8afd749b863c7533333db48a7c732cf64ebf26ca8d363f5db720c408b749b'
+[2026-11-30 10:46:34Z INFO Worker] Message received.
+[2026-11-30 10:46:34Z INFO Worker] Job message:
+ {
+  "messageType": "RunnerJobRequest",
+  "jobId": "b7bc1151-0166-5a62-b50c-d758a8a11a9b",
+  "jobDisplayName": "gates",
+  "jobName": "__default",
+  "requestId": 0,
+  "contextData": {
+    "github": {
+      "t": 2,
+      "d": [
+        {
+          "k": "repository",
+          "v": "example-org/example-app"
+        },
+        {
+          "k": "run_id",
+          "v": "46399847343"
+        },
+        {
+          "k": "run_attempt",
+          "v": "1"
+        }
+      ]
+    },
+    "job": {
+      "t": 2,
+      "d": [
+        {
+          "k": "check_run_id",
+          "v": 141783324670.0
+        },
+        {
+          "k": "workflow_ref",
+          "v": "example-org/example-app/.github/workflows/ci.yml@refs/heads/main"
+        },
+        {
+          "k": "workflow_sha",
+          "v": "749944f02bd36c622de59e95d1558f4325c352cf"
+        },
+        {
+          "k": "workflow_repository",
+          "v": "example-org/example-app"
+        },
+        {
+          "k": "workflow_file_path",
+          "v": ".github/workflows/ci.yml"
+        }
+      ]
+    }
+  }
+}
+[2026-11-30 10:46:34Z INFO JobRunner] Job ID b7bc1151-0166-5a62-b50c-d758a8a11a9b

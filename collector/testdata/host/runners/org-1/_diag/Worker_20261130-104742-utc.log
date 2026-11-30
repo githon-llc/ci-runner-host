@@ -1,0 +1,67 @@
+[2026-11-30 10:47:42Z INFO HostContext] No proxy settings were found based on environmental variables (http_proxy/https_proxy/HTTP_PROXY/HTTPS_PROXY)
+[2026-11-30 10:47:42Z INFO HostContext] Well known directory 'Bin': '/home/git/runners/org-1/bin'
+[2026-11-30 10:47:42Z INFO HostContext] Well known directory 'Root': '/home/git/runners/org-1'
+[2026-11-30 10:47:42Z INFO HostContext] Well known config file 'Credentials': '/home/git/runners/org-1/.credentials'
+[2026-11-30 10:47:42Z INFO HostContext] Well known directory 'Bin': '/home/git/runners/org-1/bin'
+[2026-11-30 10:47:42Z INFO HostContext] Well known directory 'Root': '/home/git/runners/org-1'
+[2026-11-30 10:47:42Z INFO HostContext] Well known config file 'Runner': '/home/git/runners/org-1/.runner'
+[2026-11-30 10:47:42Z INFO Worker] Version: 2.338.2
+[2026-11-30 10:47:42Z INFO Worker] Commit: d1eb12d4b115c301201de27d667284e1a80f2ab5
+[2026-11-30 10:47:42Z INFO Worker] Culture: en-US
+[2026-11-30 10:47:42Z INFO Worker] UI Culture: en-US
+[2026-11-30 10:47:42Z INFO Worker] Waiting to receive the job message from the channel.
+[2026-11-30 10:47:42Z INFO ProcessChannel] Receiving message of length 58863, with hash '361db8edb6525b72600a579fce1b3bc8bbba5361d5086ea66c5dd64b2049a5c3'
+[2026-11-30 10:47:42Z INFO Worker] Message received.
+[2026-11-30 10:47:42Z INFO Worker] Job message:
+ {
+  "messageType": "RunnerJobRequest",
+  "jobId": "7089ab65-4040-5e18-ae6f-e2ab4054c47d",
+  "jobDisplayName": "gates",
+  "jobName": "__default",
+  "requestId": 0,
+  "contextData": {
+    "github": {
+      "t": 2,
+      "d": [
+        {
+          "k": "repository",
+          "v": "example-org/example-app"
+        },
+        {
+          "k": "run_id",
+          "v": "46401909229"
+        },
+        {
+          "k": "run_attempt",
+          "v": "1"
+        }
+      ]
+    },
+    "job": {
+      "t": 2,
+      "d": [
+        {
+          "k": "check_run_id",
+          "v": 141790245089.0
+        },
+        {
+          "k": "workflow_ref",
+          "v": "example-org/example-app/.github/workflows/ci.yml@refs/pull/1653/merge"
+        },
+        {
+          "k": "workflow_sha",
+          "v": "0411ccef32f041a8d0296b2c15484df476aed4f8"
+        },
+        {
+          "k": "workflow_repository",
+          "v": "example-org/example-app"
+        },
+        {
+          "k": "workflow_file_path",
+          "v": ".github/workflows/ci.yml"
+        }
+      ]
+    }
+  }
+}
+[2026-11-30 10:47:42Z INFO JobRunner] Job ID 7089ab65-4040-5e18-ae6f-e2ab4054c47d
